@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wu Lab | Cellular Proteostasis &amp; Quality Control — Southern Methodist University (SMU)</title>
+  <meta name="description" content="The Wu Lab at Southern Methodist University (SMU), led by Dr. Zhihao Wu, investigates Ribosome-Associated Quality Control (RQC), Mitochondrial Quality Control (MQC), and cellular proteostasis in aging, neurodegeneration, and glioblastoma.">
+  <meta name="author" content="Zhihao Wu, Ph.D.">
+  <link rel="canonical" href="https://wulab-smu.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+
+  <!-- Schema.org Structured Data for AI Crawlers & Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ResearchOrganization",
+        "@id": "#wulab-smu",
+        "name": "Wu Lab — Cellular Proteostasis and Quality Control Laboratory",
+        "url": "https://wulab-smu.github.io/",
+        "alternateName": "Zhihao Wu Laboratory at SMU",
+        "description": "Research laboratory investigating Ribosome-Associated Quality Control (RQC), Mitochondrial Quality Control (MQC), MISTERMINATE, msiCAT-tailing, and NUFIP1/Clbn/ER-phagy in aging, neurodegeneration, and glioblastoma.",
+        "email": "zhihaowu@smu.edu",
+        "telephone": "+1-214-768-4854",
+        "parentOrganization": {
+          "@type": "EducationalOrganization",
+          "name": "Department of Biological Sciences, Dedman College of Humanities and Sciences, Southern Methodist University",
+          "url": "https://www.smu.edu/dedman/academics/departments/biological-sciences"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "6501 Airline Rd., DLSB R238",
+          "addressLocality": "Dallas",
+          "addressRegion": "TX",
+          "postalCode": "75248",
+          "addressCountry": "US"
+        },
+        "member": [
+          { "@id": "#zhihao-wu" },
+          { "@type": "Person", "name": "LuLu Bai", "honorificSuffix": "Ph.D.", "jobTitle": "Postdoctoral Researcher" },
+          { "@type": "Person", "name": "Yuanna Wu", "honorificSuffix": "M.D., Ph.D.", "jobTitle": "Postdoctoral Researcher (Moody Research Fellow)" },
+          { "@type": "Person", "name": "Adaeze Scholastica Gbufor", "jobTitle": "Ph.D. Candidate" },
+          { "@type": "Person", "name": "Shuhuai Yang", "jobTitle": "Ph.D. Student" },
+          { "@type": "Person", "name": "Humza Khalil", "jobTitle": "M.A. Student" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "#zhihao-wu",
+        "name": "Zhihao Wu",
+        "honorificSuffix": "Ph.D.",
+        "jobTitle": "Assistant Professor (Floyd B. James Professorship)",
+        "email": "zhihaowu@smu.edu",
+        "telephone": "+1-214-768-4854",
+        "affiliation": {
+          "@type": "EducationalOrganization",
+          "name": "Southern Methodist University"
+        },
+        "alumniOf": [
+          { "@type": "EducationalOrganization", "name": "Tsinghua University" },
+          { "@type": "EducationalOrganization", "name": "Stanford University School of Medicine" }
+        ],
+        "sameAs": [
+          "https://www.smu.edu/dedman/academics/departments/biological-sciences/people/faculty/zhihaowu",
+          "https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en"
+        ],
+        "knowsAbout": [
+          "Ribosome-Associated Quality Control (RQC)",
+          "Mitochondrial Quality Control (MQC)",
+          "Proteostasis",
+          "Neurodegenerative Diseases",
+          "Glioblastoma",
+          "Drosophila melanogaster"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Mitochondrial protein carboxyl-terminal alanine-threonine tailing promotes human glioblastoma growth by regulating mitochondrial function",
+        "datePublished": "2026-01-29",
+        "isPartOf": { "@type": "Periodical", "name": "eLife" },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12854676/",
+        "sameAs": "https://doi.org/10.7554/eLife.99438",
+        "author": [{ "@type": "Person", "name": "Bei Zhang" }, { "@type": "Person", "name": "Ting Cai" }, { "@type": "Person", "name": "Zhihao Wu" }]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "The 40S ribosomal subunit recycling complex modulates mitochondrial dynamics and endoplasmic reticulum - mitochondria tethering at mitochondrial fission/fusion hotspots",
+        "datePublished": "2025-01-25",
+        "isPartOf": { "@type": "Periodical", "name": "Nature Communications" },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11762756/",
+        "sameAs": "https://doi.org/10.1038/s41467-025-56346-3",
+        "author": [{ "@type": "Person", "name": "Foozhan Tahmasebinia" }, { "@type": "Person", "name": "Yinglu Tang" }, { "@type": "Person", "name": "Zhihao Wu" }]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Upregulation of neuronal ER-phagy improves organismal fitness and alleviates APP toxicity",
+        "datePublished": "2024-05-28",
+        "isPartOf": { "@type": "Periodical", "name": "Cell Reports" },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC114255/",
+        "sameAs": "https://doi.org/10.1016/j.celrep.2024.114255",
+        "author": [{ "@type": "Person", "name": "Wei Mou" }, { "@type": "Person", "name": "Yinglu Tang" }, { "@type": "Person", "name": "Zhihao Wu" }]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Stalled translation by mitochondrial stress upregulates a CNOT4-ZNF598 ribosomal quality control pathway important for tissue homeostasis",
+        "datePublished": "2024-02-22",
+        "isPartOf": { "@type": "Periodical", "name": "Nature Communications" },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10883933/",
+        "sameAs": "https://doi.org/10.1038/s41467-024-45525-3",
+        "author": [{ "@type": "Person", "name": "Ji Geng" }, { "@type": "Person", "name": "Zhihao Wu" }, { "@type": "Person", "name": "Bingwei Lu" }]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "MISTERMINATE Mechanistically Links Mitochondrial Dysfunction with Proteostasis Failure",
+        "datePublished": "2019-08-22",
+        "isPartOf": { "@type": "Periodical", "name": "Molecular Cell" },
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7362879/",
+        "sameAs": "https://doi.org/10.1016/j.molcel.2019.06.031",
+        "author": [{ "@type": "Person", "name": "Zhihao Wu" }, { "@type": "Person", "name": "Bingwei Lu" }]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --smu-navy: #0F2C59;
+      --smu-navy-deep: #091D3E;
+      --smu-red: #C8102E;
+      --ivory-bg: #FAF9F6;
+      --ink: #1E293B;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--ivory-bg);
+      color: var(--ink);
+    }
+    h1, h2, h3, .font-serif-editorial {
+      font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    }
+    .font-mono-tag {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    }
+    .nav-link.active {
+      color: var(--smu-red);
+      border-bottom: 2px solid var(--smu-red);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#0F2C59] selection:text-white">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <span class="w-9 h-9 rounded-lg border border-[#0F2C59]/20 bg-[#FAF9F6] flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg viewBox="0 0 32 32" class="w-6 h-6" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g transform="rotate(-22 16 19)">
+              <rect x="4.5" y="12" width="23" height="14" rx="7" stroke="#0F2C59" stroke-width="1.5"/>
+              <path d="M8 19C8 16.3 9.6 15.3 10.6 17.1C11.5 18.8 12 21.3 13.3 21.3C14.6 21.3 14.9 16.3 16.2 16.3C17.5 16.3 17.8 21.3 19.1 21.3C20.4 21.3 20.9 18.8 21.8 17.1C22.8 15.3 24 16.3 24 19" stroke="#0F2C59" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <ellipse cx="15.8" cy="5.6" rx="3.1" ry="1.5" fill="#C8102E"/>
+            <path d="M11.6 7.9H20C20 10.4 18.1 12 15.8 12C13.5 12 11.6 10.4 11.6 7.9Z" fill="#C8102E"/>
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <div class="font-serif-editorial font-bold text-[#0F2C59] text-base sm:text-lg">Wu Lab</div>
+          <div class="text-xs text-slate-500 hidden sm:block">SMU Biological Sciences</div>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+        <a href="#home" class="nav-link py-1 hover:text-[#0F2C59] transition-colors">Home</a>
+        <a href="#research" class="nav-link py-1 hover:text-[#0F2C59] transition-colors">Research</a>
+        <a href="#people" class="nav-link py-1 hover:text-[#0F2C59] transition-colors">People</a>
+        <a href="#publications" class="nav-link py-1 hover:text-[#0F2C59] transition-colors">Publications</a>
+        <a href="#resources" class="nav-link py-1 hover:text-[#0F2C59] transition-colors">Teaching &amp; Service</a>
+        <a href="#join" class="nav-link py-1 hover:text-[#0F2C59] transition-colors">Join Us</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="open-ai-modal-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[#0F2C59]/25 bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-medium hover:bg-[#0F2C59] hover:text-white transition-colors">
+          <span>AI-Ready</span>
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+        </button>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-md text-slate-700 hover:bg-slate-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#home" class="block py-1.5 hover:text-[#0F2C59]">Home</a>
+      <a href="#research" class="block py-1.5 hover:text-[#0F2C59]">Research</a>
+      <a href="#people" class="block py-1.5 hover:text-[#0F2C59]">People</a>
+      <a href="#publications" class="block py-1.5 hover:text-[#0F2C59]">Publications</a>
+      <a href="#resources" class="block py-1.5 hover:text-[#0F2C59]">Teaching &amp; Service</a>
+      <a href="#join" class="block py-1.5 hover:text-[#0F2C59]">Join Us &amp; Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="bg-[#0F2C59] text-white border-b-4 border-[#C8102E]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+        <div class="max-w-3xl space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-slate-100 text-xs font-mono-tag tracking-wide">
+            <span>Southern Methodist University</span>
+            <span>·</span>
+            <span>Department of Biological Sciences</span>
+          </div>
+          <h1 class="text-3xl sm:text-5xl font-bold leading-tight tracking-tight">
+            Cellular Proteostasis, Ribosome &amp; Mitochondrial Quality Control
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+            Led by <strong>Zhihao Wu, Ph.D.</strong> (Floyd B. James Professorship), the Wu Lab investigates how Ribosome-Associated Quality Control (RQC) and Mitochondrial Quality Control (MQC) coordinate cellular homeostasis in aging, neurodegenerative diseases, and aggressive malignancies.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#research" class="px-5 py-2.5 rounded-md bg-[#C8102E] text-white text-sm font-semibold hover:bg-[#A60D26] transition-colors">Explore Research</a>
+            <a href="#publications" class="px-5 py-2.5 rounded-md bg-white/10 text-white border border-white/25 text-sm font-semibold hover:bg-white/20 transition-colors">View Publications</a>
+            <a href="#join" class="px-5 py-2.5 rounded-md bg-transparent text-slate-200 border border-white/20 text-sm font-medium hover:text-white hover:border-white/40 transition-colors">Join the Lab</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News & Funding Highlights Strip -->
+    <section aria-label="Lab News and Funding" class="bg-white border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+        <div class="flex items-center justify-between mb-5">
+          <h2 class="text-xl font-bold text-[#0F2C59]">Recent News &amp; Milestones</h2>
+          <span class="text-xs font-mono-tag text-slate-500">Updated 2026</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <article class="p-4 rounded-lg bg-[#FAF9F6] border border-slate-200">
+            <time datetime="2026" class="text-xs font-mono-tag font-semibold text-[#C8102E]">2026 · Children's Brain Diseases Foundation</time>
+            <h3 class="font-bold text-slate-900 mt-1 text-base">New CBDF Research Grant ($37,220)</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Awarded $37,220 in new 2026 funding from the Children's Brain Diseases Foundation to support our Batten disease and cellular proteostasis research.</p>
+          </article>
+          <article class="p-4 rounded-lg bg-[#FAF9F6] border border-slate-200">
+            <time datetime="2026" class="text-xs font-mono-tag font-semibold text-[#C8102E]">2026 · Graduate Student Honors</time>
+            <h3 class="font-bold text-slate-900 mt-1 text-base">Adaeze Gbufor: SMU 3MT 1st Place &amp; ASBMB Award</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Ph.D. candidate Adaeze Scholastica Gbufor won First Place in the SMU 3MT Competition and received the SMU Graduate Student Travel Grant for the ASBMB 2026 Conference.</p>
+          </article>
+          <article class="p-4 rounded-lg bg-[#FAF9F6] border border-slate-200">
+            <time datetime="2026" class="text-xs font-mono-tag font-semibold text-[#C8102E]">2026 · Texas Innovation &amp; eLife</time>
+            <h3 class="font-bold text-slate-900 mt-1 text-base">University Innovator Award &amp; eLife Paper</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Dr. Wu received the 2026 University Innovator Award at the Texas Innovation Conference following our <em>eLife</em> study and patent filing on msiCAT-tailing in glioblastoma.</p>
+          </article>
+          <article class="p-4 rounded-lg bg-[#FAF9F6] border border-slate-200">
+            <time datetime="2025-01" class="text-xs font-mono-tag font-semibold text-[#C8102E]">2025 · Nature Communications &amp; BioEssays</time>
+            <h3 class="font-bold text-slate-900 mt-1 text-base">40S Recycling at ER-Mito Contact Sites</h3>
+            <p class="text-sm text-slate-600 mt-1.5">Demonstrated how the 40S ribosomal subunit recycling complex regulates mitochondrial dynamics and ER-mitochondria tethering, plus an invited review in <em>BioEssays</em>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Themes -->
+    <section id="research" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+      <div class="max-w-3xl mb-10">
+        <div class="text-xs font-mono-tag uppercase tracking-wider text-[#C8102E] font-semibold">Research Program</div>
+        <h2 class="text-3xl font-bold text-[#0F2C59] mt-1">Mechanisms of Cellular Quality Control</h2>
+        <p class="text-slate-600 mt-2 leading-relaxed">
+          By integrating <em>Drosophila melanogaster</em> genetics with mammalian cell biology, mouse models, and multi-omic analysis, our laboratory dissects how co-translational and organellar surveillance systems govern aging, neurodegeneration, and cancer.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-[#0F2C59]/40 transition-colors">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-medium">Theme 01 · RQC</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-3">MISTERMINATE &amp; Co-Translational QC</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Mitochondrial stress impairs translational termination of nuclear-encoded mitochondrial mRNAs on the outer mitochondrial membrane, generating toxic C-terminally extended proteins linked to Parkinson's disease and ALS/FTD.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-mono-tag text-slate-500">Models: Drosophila · Patient Cells</div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-[#0F2C59]/40 transition-colors">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-medium">Theme 02 · Glioblastoma</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-3">msiCAT-Tailing in Brain Tumors</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Investigating mitochondrial stress-induced carboxyl-terminal alanine-threonine (msiCAT) tailing on ATP5α, tumor immune evasion, and how inhibiting this pathway re-sensitizes glioblastoma stem cells to therapy.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-mono-tag text-slate-500">Focus: Cancer Stem Cells · Therapeutics</div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-[#0F2C59]/40 transition-colors">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-medium">Theme 03 · Organelle Crosstalk</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-3">40S Recycling at ER-Mitochondria Sites</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Uncovering how 40S ribosomal subunit recycling factors integrate into ER-mitochondria contact sites (ERMCSs) at fission/fusion hotspots to link ribosome metabolism with organelle homeostasis.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-mono-tag text-slate-500">Focus: ERMCS · Mitochondrial Dynamics</div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-[#0F2C59]/40 transition-colors">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-medium">Theme 04 · Aging &amp; Autophagy</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-3">Clbn/NEMF, ER-Phagy &amp; Stress Granules</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Studying how Caliban (Clbn/NEMF) coordinates the ubiquitin-proteasome system, autophagy, and stress granule formation during aging, and how neuronal ER-phagy alleviates APP toxicity.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-mono-tag text-slate-500">Focus: Proteostasis · Healthy Lifespan</div>
+        </article>
+
+        <article class="bg-white rounded-xl border border-slate-200 p-6 flex flex-col justify-between hover:border-[#0F2C59]/40 transition-colors">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-medium">Theme 05 · Neurotoxicity</span>
+            <h3 class="text-xl font-bold text-slate-900 mt-3">PVC Nanoplastics &amp; Batten / AD Models</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Examining how environmental polyvinyl chloride (PVC) nanoplastics induce proteostasis stress and exacerbate Alzheimer's disease and Batten disease (NCL) pathogenesis.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-mono-tag text-slate-500">Models: Drosophila · Mammalian Neurons</div>
+        </article>
+
+        <article class="bg-[#0F2C59] text-white rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-white/15 text-white text-xs font-mono-tag font-medium">Current Research Support</span>
+            <h3 class="text-xl font-bold mt-3">Active Grants &amp; Sponsors</h3>
+            <ul class="mt-3 space-y-2 text-xs sm:text-sm text-slate-200">
+              <li>• <strong>NIH/NIGMS R35GM150190</strong> ($1,807,303 · 2023–2028)</li>
+              <li>• <strong>ModeGene LLC</strong> ($2,020,806 · 2021–2028)</li>
+              <li>• <strong>Children's Brain Diseases Fdn.</strong> ($122,245 · 2022–Present)</li>
+              <li>• <strong>SMU Dean's Research Council</strong> ($35,438 · 2025–2026)</li>
+              <li>• <strong>Previous:</strong> CPRIT RP210068 ($250,000), NIH R15AG067470</li>
+            </ul>
+          </div>
+          <div class="mt-4 pt-3 border-t border-white/15 text-xs font-mono-tag text-slate-300">Dallas, Texas · Dedman College</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- People & Alumni -->
+    <section id="people" class="bg-white border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-xs font-mono-tag uppercase tracking-wider text-[#C8102E] font-semibold">Team</div>
+        <h2 class="text-3xl font-bold text-[#0F2C59] mt-1 mb-8">People &amp; Alumni</h2>
+
+        <!-- Principal Investigator -->
+        <article class="bg-[#FAF9F6] rounded-xl border border-slate-200 p-6 sm:p-8 mb-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+          <div class="md:col-span-3 flex flex-col items-start">
+            <div class="w-24 h-24 rounded-xl bg-[#0F2C59] text-white flex items-center justify-center font-serif-editorial text-3xl font-bold">ZW</div>
+            <div class="mt-4 space-y-1 text-xs text-slate-600">
+              <div class="font-semibold text-slate-900">Contact &amp; Profiles</div>
+              <div>DLSB R238 · (214) 768-4854</div>
+              <div><a href="mailto:zhihaowu@smu.edu" class="text-[#0F2C59] underline hover:text-[#C8102E]">zhihaowu@smu.edu</a></div>
+              <div><a href="https://www.smu.edu/dedman/academics/departments/biological-sciences/people/faculty/zhihaowu" target="_blank" rel="noopener noreferrer" class="text-[#0F2C59] underline hover:text-[#C8102E]">SMU Faculty Page</a></div>
+              <div><a href="https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="text-[#0F2C59] underline hover:text-[#C8102E]">Google Scholar</a></div>
+            </div>
+          </div>
+          <div class="md:col-span-9 space-y-3">
+            <div>
+              <span class="text-xs font-mono-tag uppercase tracking-wider text-[#C8102E] font-semibold">Principal Investigator</span>
+              <h3 class="text-2xl font-bold text-[#0F2C59]">Zhihao Wu, Ph.D.</h3>
+              <p class="text-sm font-medium text-slate-700">Assistant Professor (Floyd B. James Professorship), Department of Biological Sciences, SMU</p>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Dr. Zhihao Wu joined Southern Methodist University in 2020. He received his B.S. in Biological Sciences and Biotechnology (2004) and Ph.D. in Biology (2010) from Tsinghua University, followed by postdoctoral and Research Scientist appointments in the Department of Pathology at Stanford University School of Medicine (2011–2019).
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded bg-white border border-slate-200 text-xs text-slate-700">Ph.D., Tsinghua University (2010)</span>
+              <span class="px-2.5 py-1 rounded bg-white border border-slate-200 text-xs text-slate-700">Stanford University (2011–2019)</span>
+              <span class="px-2.5 py-1 rounded bg-white border border-slate-200 text-xs text-slate-700">Floyd B. James Professorship (2023–Present)</span>
+              <span class="px-2.5 py-1 rounded bg-white border border-slate-200 text-xs text-slate-700">University Innovator Award (2026)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Current Members & Alumni Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Current Lab Members -->
+          <div>
+            <h3 class="text-lg font-bold text-[#0F2C59] mb-4">Current Lab Members</h3>
+            <div class="space-y-4">
+              <div>
+                <div class="text-xs font-mono-tag uppercase tracking-wider text-slate-500 mb-2">Postdoctoral Researchers &amp; Research Staff</div>
+                <div class="space-y-2.5">
+                  <article class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] flex items-start justify-between gap-3">
+                    <div>
+                      <h4 class="font-bold text-slate-900 text-sm">LuLu Bai, Ph.D.</h4>
+                      <p class="text-xs text-slate-600 mt-0.5">Postdoctoral Researcher</p>
+                    </div>
+                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">2026–Present</span>
+                  </article>
+                  <article class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] flex items-start justify-between gap-3">
+                    <div>
+                      <h4 class="font-bold text-slate-900 text-sm">Yuanna Wu, M.D., Ph.D.</h4>
+                      <p class="text-xs text-slate-600 mt-0.5">Postdoctoral Researcher · Moody Research Fellow (2022–2024)</p>
+                    </div>
+                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">2022–Present</span>
+                  </article>
+                </div>
+              </div>
+
+              <div>
+                <div class="text-xs font-mono-tag uppercase tracking-wider text-slate-500 mb-2">Graduate Students</div>
+                <div class="space-y-2.5">
+                  <article class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] flex items-start justify-between gap-3">
+                    <div>
+                      <h4 class="font-bold text-slate-900 text-sm">Adaeze Scholastica Gbufor</h4>
+                      <p class="text-xs text-slate-600 mt-0.5">Ph.D. Candidate · First-Place SMU 3MT Winner, AGE &amp; AFAR 2024 Scholar</p>
+                    </div>
+                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">2022–Present</span>
+                  </article>
+                  <article class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] flex items-start justify-between gap-3">
+                    <div>
+                      <h4 class="font-bold text-slate-900 text-sm">Shuhuai Yang</h4>
+                      <p class="text-xs text-slate-600 mt-0.5">Ph.D. Student</p>
+                    </div>
+                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">2025–Present</span>
+                  </article>
+                  <article class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] flex items-start justify-between gap-3">
+                    <div>
+                      <h4 class="font-bold text-slate-900 text-sm">Humza Khalil</h4>
+                      <p class="text-xs text-slate-600 mt-0.5">M.A. Student · Joined Fall 2026</p>
+                    </div>
+                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">2026–Present</span>
+                  </article>
+                </div>
+              </div>
+
+              <div>
+                <div class="text-xs font-mono-tag uppercase tracking-wider text-slate-500 mb-2">Undergraduate Researchers</div>
+                <div class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] space-y-2 text-xs text-slate-700">
+                  <div><strong>Thu Dang</strong> (2024–Present) — Jane &amp; Jack Hamilton Undergraduate Research Scholar</div>
+                  <div><strong>Olivia Brenner</strong> (2025–Present) · <strong>Wisdom Ojo</strong> (2025–Present) · <strong>Isha Goel</strong> (2025–Present)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Alumni -->
+          <div>
+            <h3 class="text-lg font-bold text-[#0F2C59] mb-4">Lab Alumni</h3>
+            <div class="space-y-2.5">
+              <article class="p-4 rounded-lg border border-slate-200 bg-white flex items-start justify-between gap-3">
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Dr. Yinglu Tang</h4>
+                  <p class="text-xs text-slate-600 mt-0.5">Postdoctoral Fellow, University of Texas MD Anderson Cancer Center</p>
+                </div>
+                <span class="shrink-0 px-2 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag">Ph.D., 2025</span>
+              </article>
+              <article class="p-4 rounded-lg border border-slate-200 bg-white flex items-start justify-between gap-3">
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Dr. Foozhan Tahmasebinia</h4>
+                  <p class="text-xs text-slate-600 mt-0.5">Senior Scientist at Cemvita Inc. &amp; Senior Clinical Research Associate at Medpace Inc.</p>
+                </div>
+                <span class="shrink-0 px-2 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag">Ph.D., 2024</span>
+              </article>
+              <article class="p-4 rounded-lg border border-slate-200 bg-white flex items-start justify-between gap-3">
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Will Bonderer</h4>
+                  <p class="text-xs text-slate-600 mt-0.5">Business &amp; Portfolio Development Manager, Avidity Partners Management LP</p>
+                </div>
+                <span class="shrink-0 px-2 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag">M.S., 2024</span>
+              </article>
+              <article class="p-4 rounded-lg border border-slate-200 bg-white flex items-start justify-between gap-3">
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm">Jessica Snyder &amp; Niki Huggins</h4>
+                  <p class="text-xs text-slate-600 mt-0.5">Jessica Snyder (M.A., 2024) · Niki Huggins (M.A., 2021; RN, Titus Regional Medical Center)</p>
+                </div>
+                <span class="shrink-0 px-2 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag">M.A. Alumni</span>
+              </article>
+              <article class="p-4 rounded-lg border border-slate-200 bg-white">
+                <h4 class="font-bold text-slate-900 text-sm">Former Postdoctoral Fellows (2021–2026)</h4>
+                <p class="text-xs text-slate-600 mt-1">Dr. Bei Zhang (2024–2026, Provost Bridge Fellow) · Dr. Xiaomin Zheng (2024–2025) · Dr. Ting Cai (2021–2023) · Dr. Xue Li (2022–2023) · Dr. Lining Ma (2023)</p>
+              </article>
+              <article class="p-4 rounded-lg border border-slate-200 bg-white">
+                <h4 class="font-bold text-slate-900 text-sm">Undergraduate Alumni (25+ Trained)</h4>
+                <p class="text-xs text-slate-600 mt-1">Bretton Laboret (M.D. student, UT Southwestern) · Sree Nallamothu (M.D. student, Tulane University) · Hasun Krisht (NCUR 2025) · Esha Reddy (Summer Research Intensive Scholar)</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications & Patents -->
+    <section id="publications" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="text-xs font-mono-tag uppercase tracking-wider text-[#C8102E] font-semibold">Selected Works &amp; Patents</div>
+          <h2 class="text-3xl font-bold text-[#0F2C59] mt-1">Publications</h2>
+          <p class="text-sm text-slate-600 mt-1">2,061 total citations · h-index: 21 · i10-index: 24. Each entry includes direct PMID/PMC/DOI links and a <strong>Key Takeaway</strong>.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input id="pub-search" type="search" placeholder="Search title, gene, journal..." class="px-3 py-1.5 rounded-md border border-slate-300 bg-white text-sm focus:outline-none focus:border-[#0F2C59]">
+        </div>
+      </div>
+
+      <!-- Filter Pills -->
+      <div id="pub-filters" class="flex flex-wrap gap-2 mb-6" role="group" aria-label="Filter publications by topic">
+        <button type="button" class="pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-[#0F2C59] text-white" data-filter="all">All (13)</button>
+        <button type="button" class="pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:border-[#0F2C59]" data-filter="rqc">RQC &amp; MQC</button>
+        <button type="button" class="pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:border-[#0F2C59]" data-filter="cancer">Cancer / GBM</button>
+        <button type="button" class="pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:border-[#0F2C59]" data-filter="neuro">Neurodegeneration &amp; Aging</button>
+        <button type="button" class="pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:border-[#0F2C59]" data-filter="review">Reviews</button>
+      </div>
+
+      <div id="pub-list" class="space-y-4"></div>
+
+      <!-- Patents Box -->
+      <div class="mt-10 p-6 rounded-xl bg-white border border-slate-200">
+        <h3 class="text-lg font-bold text-[#0F2C59] mb-3">Patents &amp; Technology Disclosures</h3>
+        <ul class="space-y-2.5 text-sm text-slate-700">
+          <li><strong>Wu Z</strong>, Zhang B, Cai T, Lu R. <em>Compositions and methods for treating cancer by inhibiting mitochondrial stress-induced protein carboxyl-terminal alanine and threonine tailing.</em> Utility-Nonprovisional Application under 35 USC 111(a), Application # US 19/283,519.</li>
+          <li>Lu B, <strong>Wu Z</strong>, Li S. <em>Methods of Treating Related Neurodegenerative Diseases Caused by G4C2 Expansion in C9ORF72.</em> Utility-U.S. National Stage under 35 USC 371, Application # US 17/755,716.</li>
+        </ul>
+      </div>
+
+      <div class="mt-6 text-sm text-slate-600">
+        Complete publication record available on <a href="https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="text-[#0F2C59] font-semibold underline hover:text-[#C8102E]">Google Scholar</a>.
+      </div>
+    </section>
+
+    <!-- Teaching, Resources & Service -->
+    <section id="resources" class="bg-white border-y border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+        <div class="text-xs font-mono-tag uppercase tracking-wider text-[#C8102E] font-semibold">Open Science &amp; Academic Leadership</div>
+        <h2 class="text-3xl font-bold text-[#0F2C59] mt-1 mb-8">Teaching, Resources &amp; Service</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-xl bg-[#FAF9F6] border border-slate-200">
+            <h3 class="font-bold text-slate-900">Teaching at SMU</h3>
+            <ul class="text-sm text-slate-600 mt-2 space-y-1.5">
+              <li>• <strong>BIOL-3323</strong> Biology of the Brain (2023–Present)</li>
+              <li>• <strong>BIOL-6310</strong> Advanced Cell Biology (2021–Present)</li>
+              <li>• <strong>BIOL-6120</strong> Graduate Seminars (2020–Present)</li>
+            </ul>
+          </div>
+          <div class="p-6 rounded-xl bg-[#FAF9F6] border border-slate-200">
+            <h3 class="font-bold text-slate-900">Drosophila &amp; Lab Resources</h3>
+            <p class="text-sm text-slate-600 mt-2">Transgenic <em>Drosophila</em> stocks, RQC/msiCAT reporter constructs, and mitochondrial quality control assays in the 68,000 sq. ft. Dedman Life Sciences Building.</p>
+          </div>
+          <div class="p-6 rounded-xl bg-[#FAF9F6] border border-slate-200">
+            <h3 class="font-bold text-slate-900">University &amp; Editorial Service</h3>
+            <ul class="text-sm text-slate-600 mt-2 space-y-1.5">
+              <li>• <strong>Chair</strong>, SMU Institutional Biosafety Committee (IBC, 2024–Present)</li>
+              <li>• <strong>NIH Grant Reviewer</strong> (ZRG1 CDB-M 2026; CMAD 2021)</li>
+              <li>• <strong>Review Editor</strong>, <em>Frontiers in Neuroscience</em></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Us & Contact -->
+    <section id="join" class="max-w-6xl mx-auto px-4 sm:px-6 py-14">
+      <div class="bg-[#0F2C59] text-white rounded-2xl p-8 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-3">
+          <div class="text-xs font-mono-tag uppercase tracking-wider text-slate-300">Openings &amp; Contact</div>
+          <h2 class="text-2xl sm:text-3xl font-bold">Join the Wu Lab at SMU</h2>
+          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+            We welcome inquiries from motivated postdoctoral fellows, prospective Ph.D./M.S. students in Molecular and Cellular Biology, and SMU undergraduates. To apply, email Dr. Zhihao Wu with your CV and a brief statement of research interests.
+          </p>
+          <div class="pt-2 flex flex-wrap gap-4 text-sm">
+            <div><span class="text-slate-300">Email:</span> <a href="mailto:zhihaowu@smu.edu" class="font-semibold underline hover:text-slate-200">zhihaowu@smu.edu</a></div>
+            <div><span class="text-slate-300">Phone:</span> 214-768-4854</div>
+            <div><span class="text-slate-300">Address:</span> 6501 Airline Rd., DLSB R238, Dallas, TX 75248</div>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end">
+          <a href="mailto:zhihaowu@smu.edu?subject=Inquiry%20Regarding%20Wu%20Lab%20Positions" class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-[#C8102E] text-white font-semibold text-sm hover:bg-[#A60D26] transition-colors">
+            Email Dr. Zhihao Wu
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <div>© 2026 Wu Lab · Department of Biological Sciences, Southern Methodist University</div>
+      <div class="font-mono-tag">Semantic HTML5 · Schema.org JSON-LD · /llms.txt Ready</div>
+    </div>
+  </footer>
+
+  <!-- AI-Readability Inspector Modal -->
+  <div id="ai-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
+    <div class="bg-white rounded-xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 bg-[#0F2C59] text-white flex items-center justify-between">
+        <div>
+          <h3 id="ai-modal-title" class="font-bold text-lg">AI-Readability Companion Files</h3>
+          <p class="text-xs text-slate-300">Included in your deployable site package for ChatGPT, Claude, Perplexity &amp; Google AI</p>
+        </div>
+        <button id="close-ai-modal-btn" type="button" class="p-1.5 rounded-md hover:bg-white/15 text-white" aria-label="Close modal">✕</button>
+      </div>
+      <div class="px-6 pt-3 border-b border-slate-200 flex gap-2 bg-slate-50">
+        <button type="button" class="ai-tab-btn px-3 py-2 text-xs font-mono-tag font-semibold border-b-2 border-[#C8102E] text-[#0F2C59]" data-file="llms">llms.txt</button>
+        <button type="button" class="ai-tab-btn px-3 py-2 text-xs font-mono-tag font-medium text-slate-600 hover:text-[#0F2C59]" data-file="robots">robots.txt</button>
+        <button type="button" class="ai-tab-btn px-3 py-2 text-xs font-mono-tag font-medium text-slate-600 hover:text-[#0F2C59]" data-file="sitemap">sitemap.xml</button>
+      </div>
+      <div class="p-6 overflow-y-auto flex-1 bg-slate-900 text-slate-100 font-mono-tag text-xs leading-relaxed">
+        <pre id="ai-file-preview" class="whitespace-pre-wrap"></pre>
+      </div>
+      <div class="px-6 py-3 bg-white border-t border-slate-200 flex items-center justify-between">
+        <span id="copy-status" class="text-xs text-emerald-700 font-medium"></span>
+        <button id="copy-ai-btn" type="button" class="px-4 py-2 rounded-md bg-[#0F2C59] text-white text-xs font-semibold hover:bg-[#091D3E]">Copy Content</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PUBLICATIONS = [
+      {
+        year: '2026',
+        journal: 'Journal of Hazardous Materials Advances (Revised)',
+        title: 'Polyvinyl Chloride (PVC) Nanoplastics Exacerbate the Pathogenesis of Alzheimer\'s Disease (AD) and Batten Disease (BD) in Drosophila Models by Inducing Proteostasis Stress',
+        authors: 'Gbufor AS, Li X, Dang T, Zhang MS, Li Y, Brenner O, Brewster A, Brown CE, Rosenthal LN, Liu Q*, Wu Z*.',
+        takeaway: 'Demonstrates that polyvinyl chloride (PVC) nanoplastics induce proteostasis stress and accelerate Alzheimer\'s disease and Batten disease pathogenesis in Drosophila models.',
+        url: 'https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en',
+        topics: ['neuro']
+      },
+      {
+        year: '2026',
+        journal: 'eLife (PMID: 41609019 · PMCID: PMC12854676)',
+        title: 'Mitochondrial protein carboxyl-terminal alanine-threonine tailing promotes human glioblastoma growth by regulating mitochondrial function',
+        authors: 'Zhang B#, Cai T#, Reddy E, Wu Y, Mondal I, Tang Y, Gbufor AS, Wang J, Shen Y, Liu Q, Sun R, Ho WS, Lu RO, Wu Z*.',
+        takeaway: 'Identifies ATP5α msiCAT-tailing as a driver of mitochondrial membrane potential, apoptosis resistance, and tumor progression in glioblastoma.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12854676/',
+        topics: ['rqc', 'cancer']
+      },
+      {
+        year: '2025',
+        journal: 'Nature Communications (PMID: 39863576 · PMCID: PMC11762756)',
+        title: 'The 40S ribosomal subunit recycling complex modulates mitochondrial dynamics and endoplasmic reticulum - mitochondria tethering at mitochondrial fission/fusion hotspots',
+        authors: 'Tahmasebinia F, Tang Y, Tang R, Zhang Y, Bonderer W, de Oliveira M, Laboret B, Chen S, Jian R, Jiang L, Snyder M, Chen CH, Shen Y, Liu Q, Liu B*, Wu Z*.',
+        takeaway: 'Demonstrates that the 40S ribosomal recycling complex physically integrates into ER-mitochondria contact sites to control mitochondrial morphology.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11762756/',
+        topics: ['rqc']
+      },
+      {
+        year: '2025',
+        journal: 'BioEssays (PMID: 40785597 · PMCID: PMC12453390)',
+        title: 'Defective Ribosome Recycling: A Bridge Between Translation Fidelity, Organelle Dysfunction, and Diseases',
+        authors: 'Tahmasebinia F, Wu Z*.',
+        takeaway: 'Reviews how flawed ribosome recycling factors impact ribosome metabolism, organelle homeostasis, and human disease.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12453390/',
+        topics: ['rqc', 'review']
+      },
+      {
+        year: '2024',
+        journal: 'Cell Reports (PMID: 38761376)',
+        title: 'Upregulation of neuronal ER-phagy improves organismal fitness and alleviates APP toxicity',
+        authors: 'Mou W#, Tang Y#, Huang Y, Wu Z*, Cui Y*.',
+        takeaway: 'Shows that enhancing neuronal ER-phagy protects against amyloid precursor protein (APP) toxicity and improves organismal fitness.',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/38761376/',
+        topics: ['neuro']
+      },
+      {
+        year: '2024',
+        journal: 'Nature Communications (PMID: 38388640 · PMCID: PMC10883933)',
+        title: 'Stalled translation by mitochondrial stress upregulates a CNOT4-ZNF598 ribosomal quality control pathway important for tissue homeostasis',
+        authors: 'Geng J, Li S, Li Y, Wu Z, Bhurtel S, Rimal S, Khan D, Ohja R, Brandman O, Lu B*.',
+        takeaway: 'Shows CNOT4-dependent K63 ubiquitination of ZNF598 resolves stalled ribosomes under mitochondrial stress to preserve tissue health.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10883933/',
+        topics: ['rqc', 'neuro']
+      },
+      {
+        year: '2023',
+        journal: 'J. Clinical Investigation (PMID: 36757811 · PMCID: PMC10014107)',
+        title: 'PP2Ac/STRN4 negatively regulates STING-type I IFN signaling in tumor-associated macrophages',
+        authors: 'Ho WS, Mondal I, Xu B, Das O, Sun R, Chiou P, Cai X, Tahmasebinia F, McFadden E, Wu CY, Wu Z, Matsui W, Lim M, Meng Z, Lu RO*.',
+        takeaway: 'Uncovers a phosphatase regulatory mechanism suppressing innate STING-type I interferon signaling in tumor-associated macrophages.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10014107/',
+        topics: ['cancer']
+      },
+      {
+        year: '2023',
+        journal: 'Cell Insight (PMID: 37398634 · PMCID: PMC10308196)',
+        title: 'Origins of nervous tissue susceptibility to ferroptosis',
+        authors: 'Snyder J, Wu Z*.',
+        takeaway: 'Examines metabolic and redox mechanisms rendering neural tissues selectively vulnerable to ferroptotic cell death.',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/37398634/',
+        topics: ['neuro', 'review']
+      },
+      {
+        year: '2022',
+        journal: 'Nature Communications (PMID: 35504872 · PMCID: PMC9065001)',
+        title: 'Pantothenate kinase 2 interacts with PINK1 to regulate mitochondrial quality control via acetyl-CoA metabolism',
+        authors: 'Huang Y#, Wan Z#, Tang Y#, Xu J, Laboret B, Nallamothu S, Yang C, Liu B, Lu RO, Lu B, Feng J, Cao J, Hayflick S, Wu Z*, Zhou B*.',
+        takeaway: 'Establishes a mechanistic link between PANK2, acetyl-CoA metabolism, and PINK1-directed mitochondrial quality control in PKAN.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9065001/',
+        topics: ['rqc', 'neuro']
+      },
+      {
+        year: '2022',
+        journal: 'Autophagy (PMID: 35786295 · PMCID: PMC9542738)',
+        title: 'Mitochondrial quality control links two seemingly unrelated neurodegenerative diseases',
+        authors: 'Tang Y, Huang Y, Wan Z, Zhou B, Wu Z*.',
+        takeaway: 'Connects shared mitochondrial quality control defects across distinct neurodegenerative disorders.',
+        url: 'https://www.tandfonline.com/doi/full/10.1080/15548627.2022.2094605',
+        topics: ['rqc', 'neuro', 'review']
+      },
+      {
+        year: '2022',
+        journal: 'Neuromolecular Medicine (PMID: 34487301)',
+        title: 'Targeting Mitochondrial Oxidative Phosphorylation in Glioblastoma Therapy',
+        authors: 'Wu Z*, Ho WS, Lu R*.',
+        takeaway: 'Reviews therapeutic strategies targeting mitochondrial oxidative phosphorylation vulnerabilities in glioblastoma.',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/34487301/',
+        topics: ['cancer', 'review']
+      },
+      {
+        year: '2020',
+        journal: 'PNAS (PMID: 32958650) & Cell Reports (PMID: 32755582)',
+        title: 'Quality-control mechanisms targeting translationally stalled and C-terminally extended poly(GR) associated with ALS/FTD',
+        authors: 'Li S, Wu Z, Tantray I, Li Y, Chen S, Dong J, Glynn S, Vogel H, Snyder M, Lu B*.',
+        takeaway: 'Reveals how RQC and MICOS/mitochondrial ion homeostasis modulate poly(GR) toxicity in C9orf72 ALS/FTD.',
+        url: 'https://pubmed.ncbi.nlm.nih.gov/32958650/',
+        topics: ['rqc', 'neuro']
+      },
+      {
+        year: '2019',
+        journal: 'Molecular Cell (PMID: 31378462 · PMCID: PMC7362879)',
+        title: 'MISTERMINATE Mechanistically Links Mitochondrial Dysfunction with Proteostasis Failure',
+        authors: 'Wu Z#, Tantray I, Lim J, Chen S, Li Y, Davis Z, Sitron C, Dong J, Gispert S, Auburger G, Brandman O, Bi X, Snyder M, Lu B*.',
+        takeaway: 'Discovers MISTERMINATE, showing mitochondrial dysfunction impairs translation termination of C-I30 mRNA and causes toxic protein aggregation.',
+        url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7362879/',
+        topics: ['rqc', 'neuro']
+      }
+    ];
+
+    const AI_FILES = {
+      llms: `# Wu Lab — Southern Methodist University (SMU)\n\n> Cellular Proteostasis, Ribosome-Associated Quality Control (RQC), and Mitochondrial Quality Control (MQC) Laboratory led by Zhihao Wu, Ph.D.\n\n## Principal Investigator\n- Name: Zhihao Wu, Ph.D.\n- Title: Assistant Professor (Floyd B. James Professorship), Department of Biological Sciences, Dedman College of Humanities and Sciences, Southern Methodist University (SMU)\n- Email: zhihaowu@smu.edu | Phone: 214-768-4854\n- Location: 6501 Airline Rd., DLSB R238, Dallas, TX 75248\n- SMU Profile: https://www.smu.edu/dedman/academics/departments/biological-sciences/people/faculty/zhihaowu\n- Google Scholar: https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en (2,061 citations, h-index 21, i10-index 24)\n\n## Core Research Areas\n- MISTERMINATE stress pathway and co-translational quality control\n- msiCAT-tailing in glioblastoma and cancer stem cell survival\n- 40S ribosomal subunit recycling at ER-mitochondria contact sites (ERMCSs)\n- Caliban (Clbn/NEMF), ER-phagy, and stress granule formation during aging\n- PVC nanoplastics and neurodegeneration in Drosophila Alzheimer's and Batten disease models\n\n## Current Team\n- Postdocs/Staff: LuLu Bai (Ph.D.), Yuanna Wu (M.D., Ph.D.)\n- Graduate Students: Adaeze Scholastica Gbufor (Ph.D. Candidate), Shuhuai Yang (Ph.D.), Humza Khalil (M.A., Fall 2026)\n- Undergraduates: Thu Dang, Olivia Brenner, Wisdom Ojo, Isha Goel\n\n## Lab Alumni\n- Dr. Yinglu Tang (Ph.D., 2025) — Postdoctoral Fellow, UT MD Anderson Cancer Center\n- Dr. Foozhan Tahmasebinia (Ph.D., 2024) — Senior Scientist at Cemvita Inc. & Senior CRA at Medpace Inc.\n- Will Bonderer (M.S., 2024) — Business & Portfolio Development Manager, Avidity Partners Management LP\n- Former Postdocs: Dr. Bei Zhang, Dr. Xiaomin Zheng, Dr. Ting Cai, Dr. Xue Li, Dr. Lining Ma\n\n## Key Active Funding\n- NIH/NIGMS R35GM150190 ($1,807,303, 2023–2028)\n- ModeGene LLC U4174ZW202107 ($2,020,806, 2021–2028)\n- Children's Brain Diseases Foundation ($122,245, 2022–Present)\n- SMU Dean's Research Council Grant ($35,438, 2025–2026)\n\n## Selected Publications\n- Zhang et al. (2026), eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC12854676/\n- Tahmasebinia et al. (2025), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC11762756/\n- Mou et al. (2024), Cell Reports: https://pubmed.ncbi.nlm.nih.gov/38761376/\n- Geng et al. (2024), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC10883933/\n- Huang et al. (2022), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC9065001/\n- Wu et al. (2019), Molecular Cell: https://pmc.ncbi.nlm.nih.gov/articles/PMC7362879/`,
+      robots: `User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: https://wulab-smu.github.io/sitemap.xml`,
+      sitemap: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>https://wulab-smu.github.io/</loc>\n    <lastmod>2026-11-26</lastmod>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://wulab-smu.github.io/llms.txt</loc>\n    <lastmod>2026-11-26</lastmod>\n    <priority>0.9</priority>\n  </url>\n</urlset>`
+    };
+
+    let activeFilter = 'all';
+    let searchQuery = '';
+    let activeAiFile = 'llms';
+
+    function renderPublications() {
+      const list = document.getElementById('pub-list');
+      const filtered = PUBLICATIONS.filter(p => {
+        const matchTopic = activeFilter === 'all' || p.topics.includes(activeFilter);
+        const q = searchQuery.trim().toLowerCase();
+        const matchSearch = !q || p.title.toLowerCase().includes(q) || p.authors.toLowerCase().includes(q) || p.journal.toLowerCase().includes(q) || p.takeaway.toLowerCase().includes(q);
+        return matchTopic && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        list.innerHTML = '<div class="p-6 rounded-xl bg-white border border-slate-200 text-sm text-slate-500">No publications match your current filter.</div>';
+        return;
+      }
+
+      list.innerHTML = filtered.map(p => `
+        <article class="p-5 sm:p-6 rounded-xl bg-white border border-slate-200 hover:border-[#0F2C59]/40 transition-colors">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="px-2.5 py-0.5 rounded bg-[#EEF2F7] text-[#0F2C59] text-xs font-mono-tag font-semibold">${p.year} · ${p.journal}</span>
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-mono-tag font-medium text-[#C8102E] underline hover:text-[#0F2C59]">Read Paper ↗</a>
+          </div>
+          <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">${p.title}</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1.5">${p.authors}</p>
+          <div class="mt-3 p-3 rounded-lg bg-[#FAF9F6] border-l-4 border-[#0F2C59] text-xs sm:text-sm text-slate-700">
+            <strong class="text-[#0F2C59]">Key Takeaway:</strong> ${p.takeaway}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.pub-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll('.pub-filter-btn').forEach(b => {
+          b.className = 'pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-white border border-slate-200 text-slate-700 hover:border-[#0F2C59]';
+        });
+        btn.className = 'pub-filter-btn px-3 py-1.5 rounded-full text-xs font-medium bg-[#0F2C59] text-white';
+        renderPublications();
+      });
+    });
+
+    document.getElementById('pub-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderPublications();
+    });
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    const aiModal = document.getElementById('ai-modal');
+    const aiPreview = document.getElementById('ai-file-preview');
+    const copyStatus = document.getElementById('copy-status');
+
+    function renderAiPreview(key) {
+      activeAiFile = key;
+      aiPreview.textContent = AI_FILES[key] || '';
+      copyStatus.textContent = '';
+      document.querySelectorAll('.ai-tab-btn').forEach(b => {
+        if (b.dataset.file === key) {
+          b.className = 'ai-tab-btn px-3 py-2 text-xs font-mono-tag font-semibold border-b-2 border-[#C8102E] text-[#0F2C59]';
+        } else {
+          b.className = 'ai-tab-btn px-3 py-2 text-xs font-mono-tag font-medium text-slate-600 hover:text-[#0F2C59]';
+        }
+      });
+    }
+
+    document.getElementById('open-ai-modal-btn').addEventListener('click', () => {
+      renderAiPreview(activeAiFile);
+      aiModal.classList.remove('hidden');
+    });
+    document.getElementById('close-ai-modal-btn').addEventListener('click', () => {
+      aiModal.classList.add('hidden');
+    });
+    aiModal.addEventListener('click', (e) => {
+      if (e.target === aiModal) aiModal.classList.add('hidden');
+    });
+    document.querySelectorAll('.ai-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => renderAiPreview(btn.dataset.file));
+    });
+
+    document.getElementById('copy-ai-btn').addEventListener('click', () => {
+      const text = AI_FILES[activeAiFile] || '';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          copyStatus.textContent = 'Copied to clipboard!';
+        }).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        copyStatus.textContent = 'Copied to clipboard!';
+      } catch (e) {
+        copyStatus.textContent = 'Select and copy manually.';
+      }
+      document.body.removeChild(ta);
+    }
+
+    renderPublications();
+  </script>
+</body>
+</html>

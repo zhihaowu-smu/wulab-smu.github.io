@@ -1,0 +1,43 @@
+# Wu Lab — Southern Methodist University (SMU)
+
+> Cellular Proteostasis, Ribosome-Associated Quality Control (RQC), and Mitochondrial Quality Control (MQC) Laboratory led by Zhihao Wu, Ph.D.
+
+## Principal Investigator
+- Name: Zhihao Wu, Ph.D.
+- Title: Assistant Professor (Floyd B. James Professorship), Department of Biological Sciences, Dedman College of Humanities and Sciences, Southern Methodist University (SMU)
+- Email: zhihaowu@smu.edu | Phone: 214-768-4854
+- Location: 6501 Airline Rd., DLSB R238, Dallas, TX 75248
+- SMU Profile: https://www.smu.edu/dedman/academics/departments/biological-sciences/people/faculty/zhihaowu
+- Google Scholar: https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en (2,061 citations, h-index 21, i10-index 24)
+
+## Core Research Areas
+- MISTERMINATE stress pathway and co-translational quality control
+- msiCAT-tailing in glioblastoma and cancer stem cell survival
+- 40S ribosomal subunit recycling at ER-mitochondria contact sites (ERMCSs)
+- Caliban (Clbn/NEMF), ER-phagy, and stress granule formation during aging
+- PVC nanoplastics and neurodegeneration in Drosophila Alzheimer's and Batten disease models
+
+## Current Team
+- Postdocs/Staff: LuLu Bai (Ph.D.), Yuanna Wu (M.D., Ph.D.)
+- Graduate Students: Adaeze Scholastica Gbufor (Ph.D. Candidate), Shuhuai Yang (Ph.D.), Humza Khalil (M.A., Fall 2026)
+- Undergraduates: Thu Dang, Olivia Brenner, Wisdom Ojo, Isha Goel
+
+## Lab Alumni
+- Dr. Yinglu Tang (Ph.D., 2025) — Postdoctoral Fellow, UT MD Anderson Cancer Center
+- Dr. Foozhan Tahmasebinia (Ph.D., 2024) — Senior Scientist at Cemvita Inc. & Senior CRA at Medpace Inc.
+- Will Bonderer (M.S., 2024) — Business & Portfolio Development Manager, Avidity Partners Management LP
+- Former Postdocs: Dr. Bei Zhang, Dr. Xiaomin Zheng, Dr. Ting Cai, Dr. Xue Li, Dr. Lining Ma
+
+## Key Active Funding
+- NIH/NIGMS R35GM150190 ($1,807,303, 2023–2028)
+- ModeGene LLC U4174ZW202107 ($2,020,806, 2021–2028)
+- Children's Brain Diseases Foundation ($122,245, 2022–Present)
+- SMU Dean's Research Council Grant ($35,438, 2025–2026)
+
+## Selected Publications
+- Zhang et al. (2026), eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC12854676/
+- Tahmasebinia et al. (2025), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC11762756/
+- Mou et al. (2024), Cell Reports: https://pubmed.ncbi.nlm.nih.gov/38761376/
+- Geng et al. (2024), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC10883933/
+- Huang et al. (2022), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC9065001/
+- Wu et al. (2019), Molecular Cell: https://pmc.ncbi.nlm.nih.gov/articles/PMC7362879/
