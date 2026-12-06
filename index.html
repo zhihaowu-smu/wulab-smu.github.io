@@ -42,10 +42,15 @@
         "member": [
           { "@id": "#zhihao-wu" },
           { "@type": "Person", "name": "LuLu Bai", "honorificSuffix": "Ph.D.", "jobTitle": "Postdoctoral Researcher" },
-          { "@type": "Person", "name": "Yuanna Wu", "honorificSuffix": "M.D., Ph.D.", "jobTitle": "Postdoctoral Researcher (Moody Research Fellow)" },
+          { "@type": "Person", "name": "Yibo Li", "jobTitle": "Research Associate" },
           { "@type": "Person", "name": "Adaeze Scholastica Gbufor", "jobTitle": "Ph.D. Candidate" },
           { "@type": "Person", "name": "Shuhuai Yang", "jobTitle": "Ph.D. Student" },
-          { "@type": "Person", "name": "Humza Khalil", "jobTitle": "M.A. Student" }
+          { "@type": "Person", "name": "Humza Khalil", "jobTitle": "M.A. Student" },
+          { "@type": "Person", "name": "Thu Dang", "jobTitle": "Undergraduate Researcher" },
+          { "@type": "Person", "name": "Rayyan Shahid", "jobTitle": "Undergraduate Researcher" },
+          { "@type": "Person", "name": "Olivia Brenner", "jobTitle": "Undergraduate Researcher" },
+          { "@type": "Person", "name": "Wisdom Ojo", "jobTitle": "Undergraduate Researcher" },
+          { "@type": "Person", "name": "Isha Goel", "jobTitle": "Undergraduate Researcher" }
         ]
       },
       {
@@ -206,8 +211,75 @@
 
   <main>
     <!-- Hero Section -->
-    <section id="home" class="bg-[#0F2C59] text-white border-b-4 border-[#C8102E]">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+    <section id="home" class="relative overflow-hidden bg-[#0F2C59] text-white border-b-4 border-[#C8102E]">
+      <!-- Left DNA Double Helix Background SVG -->
+      <svg aria-hidden="true" viewBox="0 0 240 500" fill="none" xmlns="http://www.w3.org/2000/svg" class="pointer-events-none select-none absolute -left-16 sm:-left-10 lg:-left-6 xl:left-0 top-1/2 -translate-y-1/2 h-[115%] w-auto opacity-40 sm:opacity-60 lg:opacity-80 xl:opacity-90">
+        <defs>
+          <linearGradient id="dna-vfade-left" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="white" stop-opacity="0"/>
+            <stop offset="16%" stop-color="white" stop-opacity="1"/>
+            <stop offset="84%" stop-color="white" stop-opacity="1"/>
+            <stop offset="100%" stop-color="white" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="dna-hfade-left" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="210" y2="0">
+            <stop offset="0%" stop-color="white" stop-opacity="1"/>
+            <stop offset="68%" stop-color="white" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="white" stop-opacity="0.2"/>
+          </linearGradient>
+          <mask id="dna-mask-left">
+            <rect width="240" height="500" fill="url(#dna-vfade-left)"/>
+          </mask>
+        </defs>
+        <g mask="url(#dna-mask-left)">
+          <g transform="rotate(-14 115 250)">
+            <path d="M 103.3 -8.0 H 120.9 M 125.3 -8.0 H 142.9 M 79.4 11.0 H 117.5 M 121.9 11.0 H 160.1 M 67.0 30.0 H 112.8 M 117.2 30.0 H 163.0 M 69.9 49.0 H 108.1 M 112.5 49.0 H 150.6 M 87.1 68.0 H 104.7 M 109.1 68.0 H 126.7 M 80.4 106.0 H 105.6 M 110.0 106.0 H 135.1 M 67.3 125.0 H 109.5 M 113.9 125.0 H 156.1 M 69.3 144.0 H 114.4 M 118.8 144.0 H 163.8 M 85.9 163.0 H 118.8 M 123.2 163.0 H 156.1 M 112.2 182.0 H 121.5 M 125.9 182.0 H 135.1 M 113.7 201.0 H 121.5 M 125.9 201.0 H 133.8 M 87.1 220.0 H 119.0 M 123.4 220.0 H 155.2 M 69.9 239.0 H 114.6 M 119.0 239.0 H 163.8 M 67.0 258.0 H 109.7 M 114.1 258.0 H 156.8 M 79.4 277.0 H 105.7 M 110.1 277.0 H 136.5 M 88.4 315.0 H 104.6 M 109.0 315.0 H 125.3 M 70.5 334.0 H 107.8 M 112.2 334.0 H 149.6 M 66.7 353.0 H 112.5 M 116.9 353.0 H 162.7 M 78.4 372.0 H 117.3 M 121.7 372.0 H 160.7 M 101.8 391.0 H 120.7 M 125.1 391.0 H 144.1 M 96.2 429.0 H 120.2 M 124.6 429.0 H 148.6 M 74.8 448.0 H 116.4 M 120.8 448.0 H 162.4 M 66.2 467.0 H 111.5 M 115.9 467.0 H 161.2 M 73.2 486.0 H 107.0 M 111.4 486.0 H 145.2" stroke="url(#dna-hfade-left)" stroke-opacity="0.14" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M 115.0 -18.0 C 82.2 3.7 63.0 18.2 63.0 36.0 C 63.0 53.8 82.2 68.3 115.0 90.0 C 147.8 111.7 167.0 126.2 167.0 144.0 C 167.0 161.8 147.8 176.3 115.0 198.0 C 82.2 219.7 63.0 234.2 63.0 252.0 C 63.0 269.8 82.2 284.3 115.0 306.0 C 147.8 327.7 167.0 342.2 167.0 360.0 C 167.0 377.8 147.8 392.3 115.0 414.0 C 82.2 435.7 63.0 450.2 63.0 468.0 C 63.0 485.8 82.2 500.3 115.0 522.0" stroke="url(#dna-hfade-left)" stroke-opacity="0.13" stroke-width="2.1" stroke-linecap="round"/>
+            <path d="M 115.0 -30.0 C 147.8 -8.3 167.0 6.2 167.0 24.0 C 167.0 41.8 147.8 56.3 115.0 78.0 C 82.2 99.7 63.0 114.2 63.0 132.0 C 63.0 149.8 82.2 164.3 115.0 186.0 C 147.8 207.7 167.0 222.2 167.0 240.0 C 167.0 257.8 147.8 272.3 115.0 294.0 C 82.2 315.7 63.0 330.2 63.0 348.0 C 63.0 365.8 82.2 380.3 115.0 402.0 C 147.8 423.7 167.0 438.2 167.0 456.0 C 167.0 473.8 147.8 488.3 115.0 510.0" stroke="url(#dna-hfade-left)" stroke-opacity="0.21" stroke-width="2.6" stroke-linecap="round"/>
+            <g fill="url(#dna-hfade-left)" fill-opacity="0.18">
+              <circle cx="146.1" cy="-8.0" r="2.3"/><circle cx="163.3" cy="11.0" r="2.3"/><circle cx="166.2" cy="30.0" r="2.3"/><circle cx="153.8" cy="49.0" r="2.3"/><circle cx="129.9" cy="68.0" r="2.3"/><circle cx="77.2" cy="106.0" r="2.3"/><circle cx="64.1" cy="125.0" r="2.3"/><circle cx="66.1" cy="144.0" r="2.3"/><circle cx="82.7" cy="163.0" r="2.3"/><circle cx="109.0" cy="182.0" r="2.3"/><circle cx="137.0" cy="201.0" r="2.3"/><circle cx="158.4" cy="220.0" r="2.3"/><circle cx="167.0" cy="239.0" r="2.3"/><circle cx="160.0" cy="258.0" r="2.3"/><circle cx="139.7" cy="277.0" r="2.3"/><circle cx="85.2" cy="315.0" r="2.3"/><circle cx="67.3" cy="334.0" r="2.3"/><circle cx="63.5" cy="353.0" r="2.3"/><circle cx="75.2" cy="372.0" r="2.3"/><circle cx="98.6" cy="391.0" r="2.3"/><circle cx="151.8" cy="429.0" r="2.3"/><circle cx="165.6" cy="448.0" r="2.3"/><circle cx="164.4" cy="467.0" r="2.3"/><circle cx="148.4" cy="486.0" r="2.3"/>
+            </g>
+            <g fill="url(#dna-hfade-left)" fill-opacity="0.12">
+              <circle cx="100.1" cy="-8.0" r="2.0"/><circle cx="76.2" cy="11.0" r="2.0"/><circle cx="63.8" cy="30.0" r="2.0"/><circle cx="66.7" cy="49.0" r="2.0"/><circle cx="83.9" cy="68.0" r="2.0"/><circle cx="138.3" cy="106.0" r="2.0"/><circle cx="159.3" cy="125.0" r="2.0"/><circle cx="167.0" cy="144.0" r="2.0"/><circle cx="159.3" cy="163.0" r="2.0"/><circle cx="138.3" cy="182.0" r="2.0"/><circle cx="110.5" cy="201.0" r="2.0"/><circle cx="83.9" cy="220.0" r="2.0"/><circle cx="66.7" cy="239.0" r="2.0"/><circle cx="63.8" cy="258.0" r="2.0"/><circle cx="76.2" cy="277.0" r="2.0"/><circle cx="128.5" cy="315.0" r="2.0"/><circle cx="152.8" cy="334.0" r="2.0"/><circle cx="165.9" cy="353.0" r="2.0"/><circle cx="163.9" cy="372.0" r="2.0"/><circle cx="147.3" cy="391.0" r="2.0"/><circle cx="93.0" cy="429.0" r="2.0"/><circle cx="71.6" cy="448.0" r="2.0"/><circle cx="63.0" cy="467.0" r="2.0"/><circle cx="70.0" cy="486.0" r="2.0"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+
+      <!-- Right DNA Double Helix Background SVG -->
+      <svg aria-hidden="true" viewBox="0 0 320 500" fill="none" xmlns="http://www.w3.org/2000/svg" class="pointer-events-none select-none absolute -right-14 sm:-right-8 lg:right-2 xl:right-8 top-1/2 -translate-y-1/2 h-[120%] w-auto opacity-50 sm:opacity-75 lg:opacity-100">
+        <defs>
+          <linearGradient id="dna-vfade-right" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="white" stop-opacity="0"/>
+            <stop offset="15%" stop-color="white" stop-opacity="1"/>
+            <stop offset="85%" stop-color="white" stop-opacity="1"/>
+            <stop offset="100%" stop-color="white" stop-opacity="0"/>
+          </linearGradient>
+          <mask id="dna-mask-right">
+            <rect width="320" height="500" fill="url(#dna-vfade-right)"/>
+          </mask>
+        </defs>
+        <g mask="url(#dna-mask-right)">
+          <!-- Subtle secondary depth helix -->
+          <g transform="translate(56 18) scale(0.84) rotate(14 170 250)" opacity="0.32">
+            <path d="M 170.0 -26.0 C 132.1 -3.5 110.0 11.5 110.0 30.0 C 110.0 48.5 132.1 63.5 170.0 86.0 C 207.9 108.5 230.0 123.5 230.0 142.0 C 230.0 160.5 207.9 175.5 170.0 198.0 C 132.1 220.5 110.0 235.5 110.0 254.0 C 110.0 272.5 132.1 287.5 170.0 310.0 C 207.9 332.5 230.0 347.5 230.0 366.0 C 230.0 384.5 207.9 399.5 170.0 422.0 C 132.1 444.5 110.0 459.5 110.0 478.0 C 110.0 496.5 132.1 511.5 170.0 534.0" stroke="white" stroke-opacity="0.14" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M 170.0 -40.0 C 207.9 -17.5 230.0 -2.5 230.0 16.0 C 230.0 34.5 207.9 49.5 170.0 72.0 C 132.1 94.5 110.0 109.5 110.0 128.0 C 110.0 146.5 132.1 161.5 170.0 184.0 C 207.9 206.5 230.0 221.5 230.0 240.0 C 230.0 258.5 207.9 273.5 170.0 296.0 C 132.1 318.5 110.0 333.5 110.0 352.0 C 110.0 370.5 132.1 385.5 170.0 408.0 C 207.9 430.5 230.0 445.5 230.0 464.0 C 230.0 482.5 207.9 497.5 170.0 520.0" stroke="white" stroke-opacity="0.18" stroke-width="2.1" stroke-linecap="round"/>
+          </g>
+          <!-- Primary DNA double helix -->
+          <g transform="rotate(14 170 250)">
+            <path d="M 156.6 -16.0 H 178.2 M 182.6 -16.0 H 204.2 M 129.6 3.0 H 174.0 M 178.4 3.0 H 222.9 M 114.7 22.0 H 168.1 M 172.5 22.0 H 226.0 M 116.0 41.0 H 162.1 M 166.5 41.0 H 212.6 M 133.2 60.0 H 157.7 M 162.1 60.0 H 186.6 M 133.2 98.0 H 157.7 M 162.1 98.0 H 186.6 M 116.0 117.0 H 162.1 M 166.5 117.0 H 212.6 M 114.7 136.0 H 168.1 M 172.5 136.0 H 226.0 M 129.6 155.0 H 174.0 M 178.4 155.0 H 222.9 M 156.6 174.0 H 178.2 M 182.6 174.0 H 204.2 M 150.2 212.0 H 177.5 M 181.9 212.0 H 209.2 M 125.3 231.0 H 172.9 M 177.3 231.0 H 224.9 M 113.6 250.0 H 166.8 M 171.2 250.0 H 224.5 M 118.4 269.0 H 161.0 M 165.4 269.0 H 208.0 M 138.5 288.0 H 157.1 M 161.5 288.0 H 180.2 M 128.5 326.0 H 158.4 M 162.8 326.0 H 192.8 M 114.4 345.0 H 163.3 M 167.7 345.0 H 216.7 M 116.6 364.0 H 169.4 M 173.8 364.0 H 226.7 M 134.5 383.0 H 175.1 M 179.5 383.0 H 220.1 M 163.1 402.0 H 178.7 M 183.1 402.0 H 198.7 M 144.2 440.0 H 176.7 M 181.1 440.0 H 213.7 M 121.5 459.0 H 171.7 M 176.1 459.0 H 226.2 M 113.2 478.0 H 165.5 M 169.9 478.0 H 222.2 M 121.5 497.0 H 160.0 M 164.4 497.0 H 202.9" stroke="white" stroke-opacity="0.15" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M 170.0 -26.0 C 132.1 -3.5 110.0 11.5 110.0 30.0 C 110.0 48.5 132.1 63.5 170.0 86.0 C 207.9 108.5 230.0 123.5 230.0 142.0 C 230.0 160.5 207.9 175.5 170.0 198.0 C 132.1 220.5 110.0 235.5 110.0 254.0 C 110.0 272.5 132.1 287.5 170.0 310.0 C 207.9 332.5 230.0 347.5 230.0 366.0 C 230.0 384.5 207.9 399.5 170.0 422.0 C 132.1 444.5 110.0 459.5 110.0 478.0 C 110.0 496.5 132.1 511.5 170.0 534.0" stroke="white" stroke-opacity="0.14" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M 170.0 -40.0 C 207.9 -17.5 230.0 -2.5 230.0 16.0 C 230.0 34.5 207.9 49.5 170.0 72.0 C 132.1 94.5 110.0 109.5 110.0 128.0 C 110.0 146.5 132.1 161.5 170.0 184.0 C 207.9 206.5 230.0 221.5 230.0 240.0 C 230.0 258.5 207.9 273.5 170.0 296.0 C 132.1 318.5 110.0 333.5 110.0 352.0 C 110.0 370.5 132.1 385.5 170.0 408.0 C 207.9 430.5 230.0 445.5 230.0 464.0 C 230.0 482.5 207.9 497.5 170.0 520.0" stroke="white" stroke-opacity="0.22" stroke-width="2.8" stroke-linecap="round"/>
+            <g fill="white" fill-opacity="0.23">
+              <circle cx="207.4" cy="-16.0" r="2.6"/><circle cx="226.1" cy="3.0" r="2.6"/><circle cx="229.2" cy="22.0" r="2.6"/><circle cx="215.8" cy="41.0" r="2.6"/><circle cx="189.8" cy="60.0" r="2.6"/><circle cx="130.0" cy="98.0" r="2.6"/><circle cx="112.8" cy="117.0" r="2.6"/><circle cx="111.5" cy="136.0" r="2.6"/><circle cx="126.4" cy="155.0" r="2.6"/><circle cx="153.4" cy="174.0" r="2.6"/><circle cx="212.4" cy="212.0" r="2.6"/><circle cx="228.1" cy="231.0" r="2.6"/><circle cx="227.7" cy="250.0" r="2.6"/><circle cx="211.2" cy="269.0" r="2.6"/><circle cx="183.4" cy="288.0" r="2.6"/><circle cx="125.3" cy="326.0" r="2.6"/><circle cx="111.2" cy="345.0" r="2.6"/><circle cx="113.4" cy="364.0" r="2.6"/><circle cx="131.3" cy="383.0" r="2.6"/><circle cx="159.9" cy="402.0" r="2.6"/><circle cx="216.9" cy="440.0" r="2.6"/><circle cx="229.4" cy="459.0" r="2.6"/><circle cx="225.4" cy="478.0" r="2.6"/><circle cx="206.1" cy="497.0" r="2.6"/>
+            </g>
+            <g fill="white" fill-opacity="0.14">
+              <circle cx="153.4" cy="-16.0" r="2.2"/><circle cx="126.4" cy="3.0" r="2.2"/><circle cx="111.5" cy="22.0" r="2.2"/><circle cx="112.8" cy="41.0" r="2.2"/><circle cx="130.0" cy="60.0" r="2.2"/><circle cx="189.8" cy="98.0" r="2.2"/><circle cx="215.8" cy="117.0" r="2.2"/><circle cx="229.2" cy="136.0" r="2.2"/><circle cx="226.1" cy="155.0" r="2.2"/><circle cx="207.4" cy="174.0" r="2.2"/><circle cx="147.0" cy="212.0" r="2.2"/><circle cx="122.1" cy="231.0" r="2.2"/><circle cx="110.4" cy="250.0" r="2.2"/><circle cx="115.2" cy="269.0" r="2.2"/><circle cx="135.3" cy="288.0" r="2.2"/><circle cx="196.0" cy="326.0" r="2.2"/><circle cx="219.9" cy="345.0" r="2.2"/><circle cx="229.9" cy="364.0" r="2.2"/><circle cx="223.3" cy="383.0" r="2.2"/><circle cx="201.9" cy="402.0" r="2.2"/><circle cx="141.0" cy="440.0" r="2.2"/><circle cx="118.3" cy="459.0" r="2.2"/><circle cx="110.0" cy="478.0" r="2.2"/><circle cx="118.3" cy="497.0" r="2.2"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
         <div class="max-w-3xl space-y-5">
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-slate-100 text-xs font-mono-tag tracking-wide">
             <span>Southern Methodist University</span>
@@ -398,10 +470,10 @@
                   </article>
                   <article class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] flex items-start justify-between gap-3">
                     <div>
-                      <h4 class="font-bold text-slate-900 text-sm">Yuanna Wu, M.D., Ph.D.</h4>
-                      <p class="text-xs text-slate-600 mt-0.5">Postdoctoral Researcher · Moody Research Fellow (2022–2024)</p>
+                      <h4 class="font-bold text-slate-900 text-sm">Yibo Li</h4>
+                      <p class="text-xs text-slate-600 mt-0.5">Research Associate</p>
                     </div>
-                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">2022–Present</span>
+                    <span class="shrink-0 px-2 py-0.5 rounded bg-white border border-slate-200 text-[#0F2C59] text-xs font-mono-tag">Current</span>
                   </article>
                 </div>
               </div>
@@ -437,7 +509,7 @@
                 <div class="text-xs font-mono-tag uppercase tracking-wider text-slate-500 mb-2">Undergraduate Researchers</div>
                 <div class="p-4 rounded-lg border border-slate-200 bg-[#FAF9F6] space-y-2 text-xs text-slate-700">
                   <div><strong>Thu Dang</strong> (2024–Present) — Jane &amp; Jack Hamilton Undergraduate Research Scholar</div>
-                  <div><strong>Olivia Brenner</strong> (2025–Present) · <strong>Wisdom Ojo</strong> (2025–Present) · <strong>Isha Goel</strong> (2025–Present)</div>
+                  <div><strong>Rayyan Shahid</strong> (2024–Present) · <strong>Olivia Brenner</strong> (2025–Present) · <strong>Wisdom Ojo</strong> (2025–Present) · <strong>Isha Goel</strong> (2025–Present)</div>
                 </div>
               </div>
             </div>
@@ -477,7 +549,7 @@
               </article>
               <article class="p-4 rounded-lg border border-slate-200 bg-white">
                 <h4 class="font-bold text-slate-900 text-sm">Former Postdoctoral Fellows (2021–2026)</h4>
-                <p class="text-xs text-slate-600 mt-1">Dr. Bei Zhang (2024–2026, Provost Bridge Fellow) · Dr. Xiaomin Zheng (2024–2025) · Dr. Ting Cai (2021–2023) · Dr. Xue Li (2022–2023) · Dr. Lining Ma (2023)</p>
+                <p class="text-xs text-slate-600 mt-1">Dr. Yuanna Wu (2022–2026, Moody Research Fellow) · Dr. Bei Zhang (2024–2026, Provost Bridge Fellow) · Dr. Xiaomin Zheng (2024–2025) · Dr. Ting Cai (2021–2023) · Dr. Xue Li (2022–2023) · Dr. Lining Ma (2023)</p>
               </article>
               <article class="p-4 rounded-lg border border-slate-200 bg-white">
                 <h4 class="font-bold text-slate-900 text-sm">Undergraduate Alumni (25+ Trained)</h4>
@@ -735,7 +807,7 @@
     ];
 
     const AI_FILES = {
-      llms: `# Wu Lab — Southern Methodist University (SMU)\n\n> Cellular Proteostasis, Ribosome-Associated Quality Control (RQC), and Mitochondrial Quality Control (MQC) Laboratory led by Zhihao Wu, Ph.D.\n\n## Principal Investigator\n- Name: Zhihao Wu, Ph.D.\n- Title: Assistant Professor (Floyd B. James Professorship), Department of Biological Sciences, Dedman College of Humanities and Sciences, Southern Methodist University (SMU)\n- Email: zhihaowu@smu.edu | Phone: 214-768-4854\n- Location: 6501 Airline Rd., DLSB R238, Dallas, TX 75248\n- SMU Profile: https://www.smu.edu/dedman/academics/departments/biological-sciences/people/faculty/zhihaowu\n- Google Scholar: https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en (2,061 citations, h-index 21, i10-index 24)\n\n## Core Research Areas\n- MISTERMINATE stress pathway and co-translational quality control\n- msiCAT-tailing in glioblastoma and cancer stem cell survival\n- 40S ribosomal subunit recycling at ER-mitochondria contact sites (ERMCSs)\n- Caliban (Clbn/NEMF), ER-phagy, and stress granule formation during aging\n- PVC nanoplastics and neurodegeneration in Drosophila Alzheimer's and Batten disease models\n\n## Current Team\n- Postdocs/Staff: LuLu Bai (Ph.D.), Yuanna Wu (M.D., Ph.D.)\n- Graduate Students: Adaeze Scholastica Gbufor (Ph.D. Candidate), Shuhuai Yang (Ph.D.), Humza Khalil (M.A., Fall 2026)\n- Undergraduates: Thu Dang, Olivia Brenner, Wisdom Ojo, Isha Goel\n\n## Lab Alumni\n- Dr. Yinglu Tang (Ph.D., 2025) — Postdoctoral Fellow, UT MD Anderson Cancer Center\n- Dr. Foozhan Tahmasebinia (Ph.D., 2024) — Senior Scientist at Cemvita Inc. & Senior CRA at Medpace Inc.\n- Will Bonderer (M.S., 2024) — Business & Portfolio Development Manager, Avidity Partners Management LP\n- Former Postdocs: Dr. Bei Zhang, Dr. Xiaomin Zheng, Dr. Ting Cai, Dr. Xue Li, Dr. Lining Ma\n\n## Key Active Funding\n- NIH/NIGMS R35GM150190 ($1,807,303, 2023–2028)\n- ModeGene LLC U4174ZW202107 ($2,020,806, 2021–2028)\n- Children's Brain Diseases Foundation ($122,245, 2022–Present)\n- SMU Dean's Research Council Grant ($35,438, 2025–2026)\n\n## Selected Publications\n- Zhang et al. (2026), eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC12854676/\n- Tahmasebinia et al. (2025), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC11762756/\n- Mou et al. (2024), Cell Reports: https://pubmed.ncbi.nlm.nih.gov/38761376/\n- Geng et al. (2024), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC10883933/\n- Huang et al. (2022), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC9065001/\n- Wu et al. (2019), Molecular Cell: https://pmc.ncbi.nlm.nih.gov/articles/PMC7362879/`,
+      llms: `# Wu Lab — Southern Methodist University (SMU)\n\n> Cellular Proteostasis, Ribosome-Associated Quality Control (RQC), and Mitochondrial Quality Control (MQC) Laboratory led by Zhihao Wu, Ph.D.\n\n## Principal Investigator\n- Name: Zhihao Wu, Ph.D.\n- Title: Assistant Professor (Floyd B. James Professorship), Department of Biological Sciences, Dedman College of Humanities and Sciences, Southern Methodist University (SMU)\n- Email: zhihaowu@smu.edu | Phone: 214-768-4854\n- Location: 6501 Airline Rd., DLSB R238, Dallas, TX 75248\n- SMU Profile: https://www.smu.edu/dedman/academics/departments/biological-sciences/people/faculty/zhihaowu\n- Google Scholar: https://scholar.google.com/citations?user=n_34lScAAAAJ&hl=en (2,061 citations, h-index 21, i10-index 24)\n\n## Core Research Areas\n- MISTERMINATE stress pathway and co-translational quality control\n- msiCAT-tailing in glioblastoma and cancer stem cell survival\n- 40S ribosomal subunit recycling at ER-mitochondria contact sites (ERMCSs)\n- Caliban (Clbn/NEMF), ER-phagy, and stress granule formation during aging\n- PVC nanoplastics and neurodegeneration in Drosophila Alzheimer's and Batten disease models\n\n## Current Team\n- Postdocs/Staff: LuLu Bai (Ph.D., Postdoctoral Researcher), Yibo Li (Research Associate)\n- Graduate Students: Adaeze Scholastica Gbufor (Ph.D. Candidate), Shuhuai Yang (Ph.D.), Humza Khalil (M.A., Fall 2026)\n- Undergraduates: Thu Dang (2024–Present), Rayyan Shahid (2024–Present), Olivia Brenner (2025–Present), Wisdom Ojo (2025–Present), Isha Goel (2025–Present)\n\n## Lab Alumni\n- Dr. Yinglu Tang (Ph.D., 2025) — Postdoctoral Fellow, UT MD Anderson Cancer Center\n- Dr. Foozhan Tahmasebinia (Ph.D., 2024) — Senior Scientist at Cemvita Inc. & Senior CRA at Medpace Inc.\n- Will Bonderer (M.S., 2024) — Business & Portfolio Development Manager, Avidity Partners Management LP\n- Former Postdocs: Dr. Yuanna Wu (2022–2026, Moody Research Fellow), Dr. Bei Zhang (2024–2026, Provost Bridge Fellow), Dr. Xiaomin Zheng (2024–2025), Dr. Ting Cai (2021–2023), Dr. Xue Li (2022–2023), Dr. Lining Ma (2023)\n\n## Key Active Funding\n- NIH/NIGMS R35GM150190 ($1,807,303, 2023–2028)\n- ModeGene LLC U4174ZW202107 ($2,020,806, 2021–2028)\n- Children's Brain Diseases Foundation ($122,245, 2022–Present)\n- SMU Dean's Research Council Grant ($35,438, 2025–2026)\n\n## Selected Publications\n- Zhang et al. (2026), eLife: https://pmc.ncbi.nlm.nih.gov/articles/PMC12854676/\n- Tahmasebinia et al. (2025), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC11762756/\n- Mou et al. (2024), Cell Reports: https://pubmed.ncbi.nlm.nih.gov/38761376/\n- Geng et al. (2024), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC10883933/\n- Huang et al. (2022), Nature Communications: https://pmc.ncbi.nlm.nih.gov/articles/PMC9065001/\n- Wu et al. (2019), Molecular Cell: https://pmc.ncbi.nlm.nih.gov/articles/PMC7362879/`,
       robots: `User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nSitemap: https://wulab-smu.github.io/sitemap.xml`,
       sitemap: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>https://wulab-smu.github.io/</loc>\n    <lastmod>2026-11-26</lastmod>\n    <priority>1.0</priority>\n  </url>\n  <url>\n    <loc>https://wulab-smu.github.io/llms.txt</loc>\n    <lastmod>2026-11-26</lastmod>\n    <priority>0.9</priority>\n  </url>\n</urlset>`
     };
